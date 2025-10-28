@@ -4,7 +4,7 @@
 
 # Exclude locally vendored dependencies.
 vendor/
-
+v
 # Exclude "build-time" ignore files.
 .dockerignore
 .gcloudignore
